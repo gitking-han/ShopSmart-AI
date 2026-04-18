@@ -38,14 +38,14 @@ from sklearn.metrics import (
 # Add parent directory to path so we can import our modules
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from data.generate_dataset  import generate_dataset
+from script.generate_dataset import generate_dataset
 from model.preprocessor     import SalesPreprocessor
 
 
 # ─────────────────────────────────────────────────────────
 # Paths (all saved in the model/ folder)
 # ─────────────────────────────────────────────────────────
-DATA_PATH         = "data/sales_data.csv"
+DATA_PATH         = "script/sales_data.csv"
 MODEL_PATH        = "model/random_forest_model.joblib"
 PREPROCESSOR_PATH = "model/preprocessor.joblib"
 

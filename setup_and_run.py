@@ -30,7 +30,7 @@ if __name__ == "__main__":
     print("=" * 55)
 
     # 1. Generate dataset
-    run("python data/generate_dataset.py",
+    run("python script/generate_dataset.py",
         "Step 1/3 · Generating synthetic dataset...")
 
     # 2. Train model
